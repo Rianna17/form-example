@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button id="bt-id"type ="submit">
+        click me
+    </button>
+    <button id="but1">
+        red
+    </button>
+    <button id="but2">
+        green
+    </button>
+    <button id="but3">
+        blue
+    </button>
+    <p id="para">0</p>
+</body>
+<script>
+const button=document.getElementById("bt-id");
+const paragraph=document.getElementById("para");
+
+button.addEventListener('click',function(){
+   paragraph.innerText++;
+})
+
+   
+
+</script>
+</html>

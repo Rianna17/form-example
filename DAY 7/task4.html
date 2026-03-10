@@ -1,0 +1,51 @@
+<!-- pass con min 8 lentght =pass.len<8 10 s zda nai hona chie uske andr kam s akm ek captial letter hona chie -->
+ <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h2>Form Example</h2>
+
+    <form id="form">
+
+        <input type="text" id="username" placeholder="Enter username">
+
+        <input type="password" id="password" placeholder="Enter password">
+
+        <button type="submit">Submit</button>
+
+    </form>
+</body>
+
+<script>
+
+const form = document.querySelector("#form")
+const nameInput = document.querySelector("#username")
+const passwordInput = document.querySelector("#password")
+
+form.addEventListener("submit", function (e) {
+
+    e.preventDefault()
+
+    const name = nameInput.value
+    const password = passwordInput.value
+
+    if(password.length >= 8 && password.length <= 10 && /[A-Z]/.test(password)){
+
+        console.log("UserName:", name)
+        console.log("Password:", password)
+
+    }
+    else{
+        console.log("Invalid password")
+    }
+
+})
+
+</script>
+</html>
